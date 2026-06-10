@@ -62,6 +62,8 @@ def list_files(path: str = "~") -> str:
             table.add_row(icon, entry.name, size, mtime)
         except PermissionError:
             table.add_row("🔒", entry.name, "—", "—")
+        except (FileNotFoundError, OSError):
+            table.add_row("🔗", entry.name, "—", "—")
 
     console.print(table)
     return f"📂 {target} — {len(entries)} ta element."
