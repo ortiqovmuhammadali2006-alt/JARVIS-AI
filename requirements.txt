@@ -1,0 +1,22 @@
+# ─── AI ─────────────────────────────────
+anthropic>=0.26.0
+openai==1.30.1          # Whisper STT uchun
+
+# ─── Speech ─────────────────────────────
+SpeechRecognition==3.10.4
+pyttsx3==2.90           # offline TTS (Windows/Linux/Mac)
+# pyaudio==0.2.14         # mikrofon input (Python 3.14 da ovozli rejim uchun C++ Build Tools kerak, matn rejimi uchun shart emas)
+
+# ─── System control ─────────────────────
+psutil>=5.9.8           # process management
+pyautogui==0.9.54       # screen/keyboard automation
+keyboard==0.13.5        # global hotkeys
+
+# ─── Browser / Media ────────────────────
+yt-dlp>=2024.1.0        # youtube_play uchun video ID qidirish
+
+# ─── Utils ──────────────────────────────
+python-dotenv==1.0.1
+rich==13.7.1            # beautiful terminal UI
+pydantic>=2.12.0
+pydantic-settings>=2.7.0
